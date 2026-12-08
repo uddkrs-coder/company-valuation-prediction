@@ -1,0 +1,26 @@
+{
+  "checks": [
+    "Gradient Boosting: all 3,492 saved predictions and six metrics match",
+    "KNN (k=3): all 3,492 saved predictions and six metrics match",
+    "Raw-to-processed dataset reconstruction matches all numeric values",
+    "API: home, health, company lookup, single/CSV predictions and invalid inputs pass"
+  ],
+  "demo": {
+    "symbol": "RELIANCE",
+    "year": 2022,
+    "prediction": 2.3901620121565146
+  },
+  "status": "passed",
+  "fresh_training": {
+    "status": "passed",
+    "maximum_prediction_difference": 5.684341886080802e-14,
+    "description": "Both final models were retrained; all test predictions match archived results within tolerance."
+  },
+  "browser_flow": {
+    "status": "passed",
+    "company": "RELIANCE",
+    "year": 2022,
+    "displayed_prediction": "2.390162",
+    "console_errors": 0
+  }
+}

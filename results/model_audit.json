@@ -1,0 +1,61 @@
+{
+  "GB": {
+    "parameters": {
+      "alpha": 0.9,
+      "ccp_alpha": 0.0,
+      "criterion": "friedman_mse",
+      "init": null,
+      "learning_rate": 0.05,
+      "loss": "huber",
+      "max_depth": 2,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 10,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "n_estimators": 200,
+      "n_iter_no_change": null,
+      "random_state": 42,
+      "subsample": 1.0,
+      "tol": 0.0001,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "max_saved_prediction_delta": 3.552713678800501e-15,
+    "importance": {
+      "Return On Capital Employed": 0.24274025050615336,
+      "ROE": 0.07028936965673484,
+      "Return On Assets": 0.015778087398085335,
+      "Return On Tangible Assets": 0.0026324961001455453,
+      "Operating Profit Margin": 0.001982078578217453,
+      "Gross Profit Margin": 0.0,
+      "Net Profit Margin": 0.002309909047857514,
+      "Debt Equity Ratio": 0.1134840180330436,
+      "Interest Coverage": 0.0005481768016488332,
+      "Current Ratio": 0.0007820502850786695,
+      "Asset Turnover": 0.012887803406966582,
+      "Inventory Turnover": 0.0,
+      "Income Quality": 0.003143123418523346,
+      "Free Cash Flow Yield": 0.030040218641999943,
+      "Enterprise Value Over Ebitda": 0.46265051742721913,
+      "Market Cap": 0.03248005616746226,
+      "Dividend Yield": 0.0076014082518384395,
+      "Revenue Per Share": 0.0006504362790252187
+    }
+  },
+  "KNN": {
+    "parameters": {
+      "algorithm": "auto",
+      "leaf_size": 30,
+      "metric": "minkowski",
+      "metric_params": null,
+      "n_jobs": -1,
+      "n_neighbors": 3,
+      "p": 2,
+      "weights": "distance"
+    },
+    "max_saved_prediction_delta": 5.684341886080802e-14
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "archive": "data-and-models.zip",
+  "sha256": "f6028f1e3eb910c9ee9f0154324347506d672699c8a698baa820d954f5ecb6f6",
+  "files": {
+    "data/processed/financial_ratios.csv": "eae0211953a82f77efbc36274bd9f431dd16b85563040cc47b1d10fcc422864d",
+    "data/raw/nsestockhistoricalratios.csv": "d53d39450b76bab906bb5b963bde97a683fb5b49e21dbeba0228297a5f3aa11c",
+    "models/Final_Gradient_Boosting_Model.joblib": "f6019102a898eea13fd51116f0ba1943a88d4ac17aa6cf8603d0d8fdfbdcab1e",
+    "models/Final_KNN_Model.joblib": "16a7d1ec1b30fee339725061117f3108863f1b8501815fcbf7437cb31f2ca223",
+    "results/Actual_vs_Predicted.csv": "260fd325809bd83c79b40c438ad95ee17c525f3e15bfb6d778c9934b769c8a9b"
+  }
+}

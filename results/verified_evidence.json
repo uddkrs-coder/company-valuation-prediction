@@ -1,0 +1,312 @@
+{
+  "datasets": {
+    "raw": {
+      "file": "nsestockhistoricalratios.csv",
+      "sha256": "d53d39450b76bab906bb5b963bde97a683fb5b49e21dbeba0228297a5f3aa11c",
+      "shape": [
+        19767,
+        100
+      ],
+      "years": {
+        "2012": 1797,
+        "2013": 1797,
+        "2014": 1797,
+        "2015": 1797,
+        "2016": 1797,
+        "2017": 1797,
+        "2018": 1797,
+        "2019": 1797,
+        "2020": 1797,
+        "2021": 1797,
+        "2022": 1797
+      },
+      "companies": 1797,
+      "duplicates": 0,
+      "identifier_duplicates": 0,
+      "missing_total": 128335,
+      "model_missing": 24116,
+      "top_missing": {
+        "Cash Conversion Cycle": 13.4821,
+        "Operating Cycle": 13.4821,
+        "Average Payables": 8.8582,
+        "Average Inventory": 8.8582,
+        "Average Receivables": 8.8582,
+        "Dividend Yield": 6.7081,
+        "ROIC": 6.6677,
+        "Earnings Yield": 6.5766
+      },
+      "target_quantiles": {
+        "0.0": -168354.8124,
+        "0.01": -5.65477657083,
+        "0.25": 0.681365071275,
+        "0.5": 1.6950427455,
+        "0.75": 4.22952822725,
+        "0.95": 17.610722078,
+        "0.99": 84.38706093139996,
+        "1.0": 1156118.582
+      },
+      "negative_targets": 931,
+      "zero_targets": 59
+    },
+    "intermediate": {
+      "file": "filtered_data.csv",
+      "sha256": "6a23e6af9706958dc811718fcf4ced7dc2a57580bc8898d34b0f896a3d76864a",
+      "shape": [
+        19767,
+        100
+      ],
+      "years": {
+        "2012": 1797,
+        "2013": 1797,
+        "2014": 1797,
+        "2015": 1797,
+        "2016": 1797,
+        "2017": 1797,
+        "2018": 1797,
+        "2019": 1797,
+        "2020": 1797,
+        "2021": 1797,
+        "2022": 1797
+      },
+      "companies": 1797,
+      "duplicates": 0,
+      "identifier_duplicates": 0,
+      "missing_total": 128335,
+      "model_missing": 24116,
+      "top_missing": {
+        "Cash Conversion Cycle": 13.4821,
+        "Operating Cycle": 13.4821,
+        "Average Payables": 8.8582,
+        "Average Inventory": 8.8582,
+        "Average Receivables": 8.8582,
+        "Dividend Yield": 6.7081,
+        "ROIC": 6.6677,
+        "Earnings Yield": 6.5766
+      },
+      "target_quantiles": {
+        "0.0": -168354.8124,
+        "0.01": -5.65477657083,
+        "0.25": 0.681365071275,
+        "0.5": 1.6950427455,
+        "0.75": 4.22952822725,
+        "0.95": 17.610722078,
+        "0.99": 84.38706093139996,
+        "1.0": 1156118.582
+      },
+      "negative_targets": 931,
+      "zero_targets": 59
+    },
+    "processed": {
+      "file": "filtered_data_cleaned.csv",
+      "sha256": "eae0211953a82f77efbc36274bd9f431dd16b85563040cc47b1d10fcc422864d",
+      "shape": [
+        18510,
+        100
+      ],
+      "years": {
+        "2012": 1521,
+        "2013": 1578,
+        "2014": 1607,
+        "2015": 1644,
+        "2016": 1678,
+        "2017": 1718,
+        "2018": 1752,
+        "2019": 1760,
+        "2020": 1760,
+        "2021": 1758,
+        "2022": 1734
+      },
+      "companies": 1766,
+      "duplicates": 0,
+      "identifier_duplicates": 0,
+      "missing_total": 0,
+      "model_missing": 0,
+      "top_missing": {
+        "Year": 0.0,
+        "Stock": 0.0,
+        "Asset Turnover": 0.0,
+        "Average Inventory": 0.0,
+        "Average Payables": 0.0,
+        "Average Receivables": 0.0,
+        "Book Value Per Share": 0.0,
+        "Capex Per Share": 0.0
+      },
+      "target_quantiles": {
+        "0.0": -168354.8124,
+        "0.01": -5.65477657083,
+        "0.25": 0.681365071275,
+        "0.5": 1.6950427455,
+        "0.75": 4.22952822725,
+        "0.95": 17.610722078,
+        "0.99": 84.38706093139996,
+        "1.0": 1156118.582
+      },
+      "negative_targets": 931,
+      "zero_targets": 59
+    },
+    "stage3": {
+      "file": "filtered_data_cleaned (1).csv",
+      "sha256": "eae0211953a82f77efbc36274bd9f431dd16b85563040cc47b1d10fcc422864d",
+      "shape": [
+        18510,
+        100
+      ],
+      "years": {
+        "2012": 1521,
+        "2013": 1578,
+        "2014": 1607,
+        "2015": 1644,
+        "2016": 1678,
+        "2017": 1718,
+        "2018": 1752,
+        "2019": 1760,
+        "2020": 1760,
+        "2021": 1758,
+        "2022": 1734
+      },
+      "companies": 1766,
+      "duplicates": 0,
+      "identifier_duplicates": 0,
+      "missing_total": 0,
+      "model_missing": 0,
+      "top_missing": {
+        "Year": 0.0,
+        "Stock": 0.0,
+        "Asset Turnover": 0.0,
+        "Average Inventory": 0.0,
+        "Average Payables": 0.0,
+        "Average Receivables": 0.0,
+        "Book Value Per Share": 0.0,
+        "Capex Per Share": 0.0
+      },
+      "target_quantiles": {
+        "0.0": -168354.8124,
+        "0.01": -5.65477657083,
+        "0.25": 0.681365071275,
+        "0.5": 1.6950427455,
+        "0.75": 4.22952822725,
+        "0.95": 17.610722078,
+        "0.99": 84.38706093139996,
+        "1.0": 1156118.582
+      },
+      "negative_targets": 931,
+      "zero_targets": 59
+    }
+  },
+  "features": [
+    "Return On Capital Employed",
+    "ROE",
+    "Return On Assets",
+    "Return On Tangible Assets",
+    "Operating Profit Margin",
+    "Gross Profit Margin",
+    "Net Profit Margin",
+    "Debt Equity Ratio",
+    "Interest Coverage",
+    "Current Ratio",
+    "Asset Turnover",
+    "Inventory Turnover",
+    "Income Quality",
+    "Free Cash Flow Yield",
+    "Enterprise Value Over Ebitda",
+    "Market Cap",
+    "Dividend Yield",
+    "Revenue Per Share"
+  ],
+  "splits": {
+    "train": 11498,
+    "validation": 3520,
+    "final_train": 15018,
+    "test": 3492
+  },
+  "baseline_prediction": 1.638539121,
+  "metrics": {
+    "Gradient Boosting": {
+      "MAE": 7.400691441314192,
+      "MSE": 87379.65569204056,
+      "RMSE": 295.60050015526116,
+      "R2": 0.0036002901624732075,
+      "Median_AE": 0.595661657029256,
+      "Spearman": 0.8360416063714853
+    },
+    "KNN": {
+      "MAE": 15.821409684945579,
+      "MSE": 328926.54245996446,
+      "RMSE": 573.5211787370755,
+      "R2": -2.7507851097520826,
+      "Median_AE": 0.6449961817001761,
+      "Spearman": 0.856568800488521
+    },
+    "Median baseline": {
+      "MAE": 8.87025585993102,
+      "MSE": 87752.4982438183,
+      "RMSE": 296.2304816250656,
+      "R2": -0.0006512739741004747,
+      "Median_AE": 1.13854658785,
+      "Spearman": null
+    }
+  },
+  "target_matches_pb": 18510,
+  "yearly": {
+    "2021": {
+      "n": 1758,
+      "Gradient Boosting": {
+        "MAE": 12.760648625958199,
+        "MSE": 173275.11138872648,
+        "RMSE": 416.2632717268321,
+        "R2": 0.0029970622241355382,
+        "Median_AE": 0.6708451382044776,
+        "Spearman": 0.8374532059477999
+      },
+      "KNN": {
+        "MAE": 29.104825187891205,
+        "MSE": 653174.2098513576,
+        "RMSE": 808.1919387443539,
+        "R2": -2.7582812723766716,
+        "Median_AE": 0.6823026121949515,
+        "Spearman": 0.8615474410669273
+      }
+    },
+    "2022": {
+      "n": 1734,
+      "Gradient Boosting": {
+        "MAE": 1.966547998059197,
+        "MSE": 295.3355566461881,
+        "RMSE": 17.185329692682306,
+        "R2": 0.13602392136048636,
+        "Median_AE": 0.5392961043978675,
+        "Spearman": 0.8334246748572673
+      },
+      "KNN": {
+        "MAE": 2.3541406802290825,
+        "MSE": 191.01808045509406,
+        "RMSE": 13.82092907351362,
+        "R2": 0.4411947752753955,
+        "Median_AE": 0.6041698256966764,
+        "Spearman": 0.8511610399202582
+      }
+    }
+  },
+  "target_test_quantiles": {
+    "0.0": -294.4695271,
+    "0.01": -2.9087307178199997,
+    "0.25": 0.8707247069,
+    "0.5": 1.876168271,
+    "0.75": 4.1808786575,
+    "0.95": 12.566300483999997,
+    "0.99": 32.451664813899995,
+    "1.0": 17462.90174
+  },
+  "correlation_roa_tangible": 0.999697534633959,
+  "gb_error_percentiles": {
+    "0.5": 0.595661657029256,
+    "0.75": 1.3661771758818102,
+    "0.9": 3.021372498725616,
+    "0.95": 4.9705787586197285,
+    "0.99": 25.617051424394383,
+    "1.0": 17430.579755701874
+  },
+  "gb_largest_error_share_squared": 0.9997374911649508,
+  "companies_overlap": 1757,
+  "test_company_count": 1758
+}
